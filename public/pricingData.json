@@ -1,0 +1,69 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": 20,
+    "duration": "per month",
+    "description": "Perfect for beginners starting their fitness journey.",
+    "features": [
+      "Access to gym equipment",
+      "Locker room access",
+      "Free Wi-Fi",
+      "1 fitness assessment"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "price": 40,
+    "duration": "per month",
+    "description": "Ideal for regular gym users who want more support.",
+    "features": [
+      "All Basic features",
+      "Access to group classes",
+      "2 personal training sessions",
+      "Diet plan guidance"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": 70,
+    "popolar":true,
+    "duration": "per month",
+    "description": "Best for serious fitness enthusiasts.",
+    "features": [
+      "All Standard features",
+      "Unlimited personal training",
+      "Access to all classes",
+      "Sauna & spa access",
+      "Priority support"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Annual Plan",
+    "price": 400,
+    "duration": "per year",
+    "description": "Save more with a full-year commitment.",
+    "features": [
+      "All Premium features",
+      "2 months free",
+      "Free gym merchandise",
+      "Priority booking for classes"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Student Plan",
+    "price": 25,
+    "duration": "per month",
+    "description": "Affordable option for students.",
+    "features": [
+      "Access to gym equipment",
+      "Group classes (limited)",
+      "Student ID required",
+      "Flexible timing"
+    ]
+  }
+]
